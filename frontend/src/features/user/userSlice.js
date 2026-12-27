@@ -127,7 +127,7 @@ export const forgotPassword = createAsyncThunk(
         },
       };
       const { data } = await axios.post(
-        "http://localhost:5000/api/v1/password/forgot",
+        "https://shopsphere-282q.onrender.com/api/v1/password/forgot",
         {email},
         config,
       );
