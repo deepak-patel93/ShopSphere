@@ -149,7 +149,7 @@ export const resetPassword = createAsyncThunk(
         },
       };
       const { data } = await axios.post(
-        `/api/v1/reset/${token}`,
+        `https://shopsphere-282q.onrender.com/api/v1/reset/${token}`,
         userData,
         config,
       );
