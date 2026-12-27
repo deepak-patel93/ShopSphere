@@ -12,10 +12,13 @@ import cors from 'cors';
 
 // import fileUpload from "express-fileupload";
 
-
+const allowedOrigins = [
+    "http://localhost:5173",
+    "https://shop-sphere-pi-liart.vercel.app"
+];
 const app=express();
 app.use(cors({
-    origin: process.env.API_URL,
+    origin: allowedOrigins,
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"]
